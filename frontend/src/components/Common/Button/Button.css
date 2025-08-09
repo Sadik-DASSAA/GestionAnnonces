@@ -1,0 +1,30 @@
+/* frontend/src/components/Common/Button/Button.css */
+.button {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.button.primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.button.primary:hover {
+  background-color: #0056b3;
+}
+
+.button.success {
+  background-color: #28a745;
+  color: white;
+}
+
+.button.success:hover {
+  background-color: #218838;
+}
+
+/* Ajoutez d'autres variantes comme 'danger', 'secondary', etc. */

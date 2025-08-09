@@ -1,0 +1,45 @@
+/* frontend/src/components/Common/TextArea/TextArea.css */
+
+.textarea-group {
+  margin-bottom: 1rem;
+}
+
+.textarea-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.textarea-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  resize: vertical; /* Permet à l'utilisateur de redimensionner verticalement */
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.textarea-field:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.textarea-field::placeholder {
+  color: #aaa;
+}
+
+/* Style pour les textareas en état d'erreur */
+.textarea-error-border {
+  border-color: #dc3545;
+}
+
+.textarea-error-message {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}

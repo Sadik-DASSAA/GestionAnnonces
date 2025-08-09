@@ -1,0 +1,44 @@
+/* frontend/src/components/Common/Input/Input.css */
+
+.input-group {
+  margin-bottom: 1rem; /* Espace entre les groupes d'inputs */
+}
+
+.input-label {
+  display: block; /* Le label prend toute la largeur */
+  margin-bottom: 0.5rem; /* Espace entre le label et l'input */
+  font-weight: bold;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.input-field {
+  width: 100%; /* L'input prend toute la largeur disponible */
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Inclure padding et border dans la largeur */
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #007bff; /* Couleur de bordure au focus */
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); /* Ombre au focus */
+}
+
+.input-field::placeholder {
+  color: #aaa;
+}
+
+/* Style pour les inputs en état d'erreur */
+.input-error-border {
+  border-color: #dc3545; /* Bordure rouge pour l'erreur */
+}
+
+.input-error-message {
+  color: #dc3545; /* Texte rouge pour le message d'erreur */
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}

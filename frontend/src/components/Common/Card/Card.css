@@ -1,0 +1,31 @@
+/* frontend/src/components/Common/Card/Card.css */
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Ombre douce */
+  background-color: #fff;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column; /* Organise le contenu en colonne */
+  height: 100%; /* Utile dans une grille pour aligner les hauteurs */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Effet de légère élévation au survol */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Styles pour le contenu à l'intérieur de la carte, si nécessaire */
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #0056b3;
+}
+
+.card p {
+  margin-bottom: 0.5rem;
+  color: #555;
+  line-height: 1.5;
+}
